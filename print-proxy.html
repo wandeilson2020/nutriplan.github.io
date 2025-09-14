@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Print Proxy</title>
+</head>
+<body>
+    <script>
+        // Ouça mensagens enviadas de qualquer lugar
+        window.addEventListener('message', function(event) {
+            // Verifique se a mensagem é a que você espera
+            if (event.data === 'printPlan') {
+                // Se for, execute a impressão na página pai
+                window.print();
+            }
+        });
+    </script>
+    <p>Este é um proxy de impressão. Não se preocupe, este texto não será exibido.</p>
+</body>
+</html>
